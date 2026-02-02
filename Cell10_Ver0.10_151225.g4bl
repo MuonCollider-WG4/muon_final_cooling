@@ -208,185 +208,185 @@ place MU2_2 z=60585.183050000036
 solenoid MU2_3 coil=M_C current=-3.740582725098888 color=1,0,1,1
 place MU2_3 z=60285.183050000036
                 
-solenoid MD1_1 coil=M_C current=46.449521008575765 color=1,0,1,1
+solenoid MD1_1 coil=M_C current=35.92873403898761 color=1,0,1,1
 place MD1_1 z=3889.3626900000004
-solenoid MD1_2 coil=M_C current=30.055307039197267 color=1,0,1,1
+solenoid MD1_2 coil=M_C current=29.220893909965127 color=1,0,1,1
 place MD1_2 z=4439.36269
-solenoid MD1_3 coil=M_C current=19.19028658302817 color=1,0,1,1
+solenoid MD1_3 coil=M_C current=29.239845211015584 color=1,0,1,1
 place MD1_3 z=4989.36269
-solenoid MD1_4 coil=M_C current=-25.791056315135886 color=1,0,1,1
+solenoid MD1_4 coil=M_C current=18.88985426713993 color=1,0,1,1
 place MD1_4 z=5539.362689999999
-solenoid MD1_5 coil=M_C current=39.06415270484646 color=1,0,1,1
+solenoid MD1_5 coil=M_C current=34.5488922321532 color=1,0,1,1
 place MD1_5 z=6089.36269
-solenoid MD1_6 coil=M_C current=-41.46102385004129 color=1,0,1,1
+solenoid MD1_6 coil=M_C current=-36.6917701814428 color=1,0,1,1
 place MD1_6 z=6639.362690000001
-solenoid MD1_7 coil=M_C current=29.051735849818787 color=1,0,1,1
+solenoid MD1_7 coil=M_C current=-21.273457353687235 color=1,0,1,1
 place MD1_7 z=7189.36269
-solenoid MD1_8 coil=M_C current=-22.850073888781836 color=1,0,1,1
+solenoid MD1_8 coil=M_C current=-34.81816711470245 color=1,0,1,1
 place MD1_8 z=7739.36269
-solenoid MD1_9 coil=M_C current=-37.72552775590047 color=1,0,1,1
+solenoid MD1_9 coil=M_C current=-36.68055215257629 color=1,0,1,1
 place MD1_9 z=8289.36269
-solenoid MD1_10 coil=M_C current=-61.2857441117949 color=1,0,1,1
+solenoid MD1_10 coil=M_C current=-47.40998811318458 color=1,0,1,1
 place MD1_10 z=8839.36269
-solenoid MD2_1 coil=M_C current=-29.424584936261923 color=1,0,1,1
+solenoid MD2_1 coil=M_C current=-34.839400816736436 color=1,0,1,1
 place MD2_1 z=10876.547379999996
-solenoid MD2_2 coil=M_C current=-3.9208662635882234 color=1,0,1,1
+solenoid MD2_2 coil=M_C current=-32.06424257239857 color=1,0,1,1
 place MD2_2 z=11426.547379999995
-solenoid MD2_3 coil=M_C current=-10.48474907091593 color=1,0,1,1
+solenoid MD2_3 coil=M_C current=-30.311910769318313 color=1,0,1,1
 place MD2_3 z=11976.547379999996
-solenoid MD2_4 coil=M_C current=-6.0657799057706026 color=1,0,1,1
+solenoid MD2_4 coil=M_C current=-16.165570075236914 color=1,0,1,1
 place MD2_4 z=12526.547379999996
-solenoid MD2_5 coil=M_C current=7.190719212127629 color=1,0,1,1
+solenoid MD2_5 coil=M_C current=-34.18716624297294 color=1,0,1,1
 place MD2_5 z=13076.547379999998
-solenoid MD2_6 coil=M_C current=-7.438227465243698 color=1,0,1,1
+solenoid MD2_6 coil=M_C current=35.363150066429 color=1,0,1,1
 place MD2_6 z=13626.547379999996
-solenoid MD2_7 coil=M_C current=6.488758029729789 color=1,0,1,1
+solenoid MD2_7 coil=M_C current=17.294022010778242 color=1,0,1,1
 place MD2_7 z=14176.547379999996
-solenoid MD2_8 coil=M_C current=11.589012254280076 color=1,0,1,1
+solenoid MD2_8 coil=M_C current=33.505396240257014 color=1,0,1,1
 place MD2_8 z=14726.547379999996
-solenoid MD2_9 coil=M_C current=4.473127064193508 color=1,0,1,1
+solenoid MD2_9 coil=M_C current=36.58682099144185 color=1,0,1,1
 place MD2_9 z=15276.547379999996
-solenoid MD2_10 coil=M_C current=34.62099756614411 color=1,0,1,1
+solenoid MD2_10 coil=M_C current=40.998121087241344 color=1,0,1,1
 place MD2_10 z=15826.547379999998
-solenoid MD3_1 coil=M_C current=21.862051545483222 color=1,0,1,1
+solenoid MD3_1 coil=M_C current=27.03774859000882 color=1,0,1,1
 place MD3_1 z=17643.765200000005
-solenoid MD3_2 coil=M_C current=5.8620573709497625 color=1,0,1,1
+solenoid MD3_2 coil=M_C current=35.568926239560064 color=1,0,1,1
 place MD3_2 z=18193.765200000005
-solenoid MD3_3 coil=M_C current=11.953012187900656 color=1,0,1,1
+solenoid MD3_3 coil=M_C current=28.262695317817048 color=1,0,1,1
 place MD3_3 z=18743.7652
-solenoid MD3_4 coil=M_C current=-0.8235425713932559 color=1,0,1,1
+solenoid MD3_4 coil=M_C current=5.104444326242072 color=1,0,1,1
 place MD3_4 z=19293.765200000005
-solenoid MD3_5 coil=M_C current=-1.7192362478004906 color=1,0,1,1
+solenoid MD3_5 coil=M_C current=30.74840467262128 color=1,0,1,1
 place MD3_5 z=19843.765200000005
-solenoid MD3_6 coil=M_C current=1.7893447188398033 color=1,0,1,1
+solenoid MD3_6 coil=M_C current=-32.002038449328566 color=1,0,1,1
 place MD3_6 z=20393.765200000005
-solenoid MD3_7 coil=M_C current=0.8905315390750391 color=1,0,1,1
+solenoid MD3_7 coil=M_C current=-5.520227494656528 color=1,0,1,1
 place MD3_7 z=20943.765200000005
-solenoid MD3_8 coil=M_C current=-13.404396042047741 color=1,0,1,1
+solenoid MD3_8 coil=M_C current=-31.698733476389624 color=1,0,1,1
 place MD3_8 z=21493.7652
-solenoid MD3_9 coil=M_C current=-6.810349619886106 color=1,0,1,1
+solenoid MD3_9 coil=M_C current=-41.330876613069314 color=1,0,1,1
 place MD3_9 z=22043.765200000005
-solenoid MD3_10 coil=M_C current=-26.271510602214164 color=1,0,1,1
+solenoid MD3_10 coil=M_C current=-32.49743291691105 color=1,0,1,1
 place MD3_10 z=22593.765200000005
-solenoid MD4_1 coil=M_C current=-15.050374369425892 color=1,0,1,1
+solenoid MD4_1 coil=M_C current=-16.373396949490438 color=1,0,1,1
 place MD4_1 z=24443.746580000014
-solenoid MD4_2 coil=M_C current=-10.013078118817198 color=1,0,1,1
+solenoid MD4_2 coil=M_C current=-24.926215681282063 color=1,0,1,1
 place MD4_2 z=24993.746580000014
-solenoid MD4_3 coil=M_C current=-0.6273763956336772 color=1,0,1,1
+solenoid MD4_3 coil=M_C current=-25.576221618900064 color=1,0,1,1
 place MD4_3 z=25543.74658000001
-solenoid MD4_4 coil=M_C current=-6.937304243533578 color=1,0,1,1
+solenoid MD4_4 coil=M_C current=-7.01941834381764 color=1,0,1,1
 place MD4_4 z=26093.746580000014
-solenoid MD4_5 coil=M_C current=2.5851696074962796 color=1,0,1,1
+solenoid MD4_5 coil=M_C current=-26.483054199037344 color=1,0,1,1
 place MD4_5 z=26643.746580000014
-solenoid MD4_6 coil=M_C current=-2.7753437574978888 color=1,0,1,1
+solenoid MD4_6 coil=M_C current=28.430498465046725 color=1,0,1,1
 place MD4_6 z=27193.746580000014
-solenoid MD4_7 coil=M_C current=7.924357231955746 color=1,0,1,1
+solenoid MD4_7 coil=M_C current=8.01707399703415 color=1,0,1,1
 place MD4_7 z=27743.74658000001
-solenoid MD4_8 coil=M_C current=0.7590737675391004 color=1,0,1,1
+solenoid MD4_8 coil=M_C current=30.935759606501442 color=1,0,1,1
 place MD4_8 z=28293.74658000001
-solenoid MD4_9 coil=M_C current=12.777288356334706 color=1,0,1,1
+solenoid MD4_9 coil=M_C current=31.798246267244725 color=1,0,1,1
 place MD4_9 z=28843.746580000014
-solenoid MD4_10 coil=M_C current=20.194296292478125 color=1,0,1,1
+solenoid MD4_10 coil=M_C current=21.96177450007075 color=1,0,1,1
 place MD4_10 z=29393.746580000014
-solenoid MD5_1 coil=M_C current=19.906103289812375 color=1,0,1,1
+solenoid MD5_1 coil=M_C current=12.612598844989497 color=1,0,1,1
 place MD5_1 z=30921.499400000022
-solenoid MD5_2 coil=M_C current=9.507395765971198 color=1,0,1,1
+solenoid MD5_2 coil=M_C current=18.60219249592325 color=1,0,1,1
 place MD5_2 z=31471.499400000022
-solenoid MD5_3 coil=M_C current=10.64186868566368 color=1,0,1,1
+solenoid MD5_3 coil=M_C current=42.681093953308604 color=1,0,1,1
 place MD5_3 z=32021.49940000002
-solenoid MD5_4 coil=M_C current=1.5878967142509828 color=1,0,1,1
+solenoid MD5_4 coil=M_C current=15.797164847456083 color=1,0,1,1
 place MD5_4 z=32571.499400000022
-solenoid MD5_5 coil=M_C current=-11.807074712757169 color=1,0,1,1
+solenoid MD5_5 coil=M_C current=10.592061918230563 color=1,0,1,1
 place MD5_5 z=33121.49940000002
-solenoid MD5_6 coil=M_C current=12.059778770258736 color=1,0,1,1
+solenoid MD5_6 coil=M_C current=-10.816243048306585 color=1,0,1,1
 place MD5_6 z=33671.49940000002
-solenoid MD5_7 coil=M_C current=-1.691740984670364 color=1,0,1,1
+solenoid MD5_7 coil=M_C current=-16.81921280763313 color=1,0,1,1
 place MD5_7 z=34221.49940000003
-solenoid MD5_8 coil=M_C current=-11.597341606658022 color=1,0,1,1
+solenoid MD5_8 coil=M_C current=-46.48358280397474 color=1,0,1,1
 place MD5_8 z=34771.49940000002
-solenoid MD5_9 coil=M_C current=-10.590283605964906 color=1,0,1,1
+solenoid MD5_9 coil=M_C current=-20.700238597671145 color=1,0,1,1
 place MD5_9 z=35321.49940000002
-solenoid MD5_10 coil=M_C current=-22.629712780267244 color=1,0,1,1
+solenoid MD5_10 coil=M_C current=-14.32736821677264 color=1,0,1,1
 place MD5_10 z=35871.49940000002
-solenoid MD6_1 coil=M_C current=-15.564808128124943 color=1,0,1,1
+solenoid MD6_1 coil=M_C current=-13.630006828307307 color=1,0,1,1
 place MD6_1 z=37020.066230000026
-solenoid MD6_2 coil=M_C current=-10.115777370551609 color=1,0,1,1
+solenoid MD6_2 coil=M_C current=-12.024389679736025 color=1,0,1,1
 place MD6_2 z=37570.06623000003
-solenoid MD6_3 coil=M_C current=-3.9236350680875667 color=1,0,1,1
+solenoid MD6_3 coil=M_C current=0.08594501307639779 color=1,0,1,1
 place MD6_3 z=38120.066230000026
-solenoid MD6_4 coil=M_C current=-2.335503120102275 color=1,0,1,1
+solenoid MD6_4 coil=M_C current=-12.78555750122918 color=1,0,1,1
 place MD6_4 z=38670.066230000026
-solenoid MD6_5 coil=M_C current=8.072264086474712 color=1,0,1,1
+solenoid MD6_5 coil=M_C current=12.703481437326722 color=1,0,1,1
 place MD6_5 z=39220.06623000002
-solenoid MD6_6 coil=M_C current=-8.042006362699931 color=1,0,1,1
+solenoid MD6_6 coil=M_C current=-12.653068919877363 color=1,0,1,1
 place MD6_6 z=39770.066230000026
-solenoid MD6_7 coil=M_C current=2.308412973567176 color=1,0,1,1
+solenoid MD6_7 coil=M_C current=12.629311736895758 color=1,0,1,1
 place MD6_7 z=40320.06623000003
-solenoid MD6_8 coil=M_C current=3.8782342923880395 color=1,0,1,1
+solenoid MD6_8 coil=M_C current=-0.08490111819152152 color=1,0,1,1
 place MD6_8 z=40870.066230000026
-solenoid MD6_9 coil=M_C current=9.994335600013034 color=1,0,1,1
+solenoid MD6_9 coil=M_C current=11.8685068537218 color=1,0,1,1
 place MD6_9 z=41420.066230000026
-solenoid MD6_10 coil=M_C current=15.364372177200485 color=1,0,1,1
+solenoid MD6_10 coil=M_C current=13.440483729405281 color=1,0,1,1
 place MD6_10 z=41970.06623000002
-solenoid MD7_1 coil=M_C current=13.950664386167297 color=1,0,1,1
+solenoid MD7_1 coil=M_C current=20.968234018359627 color=1,0,1,1
 place MD7_1 z=42984.48537000004
-solenoid MD7_2 coil=M_C current=7.340675622381123 color=1,0,1,1
+solenoid MD7_2 coil=M_C current=7.475638295831616 color=1,0,1,1
 place MD7_2 z=43534.48537000004
-solenoid MD7_3 coil=M_C current=2.2897187029621278 color=1,0,1,1
+solenoid MD7_3 coil=M_C current=-2.6827386141466967 color=1,0,1,1
 place MD7_3 z=44084.48537000004
-solenoid MD7_4 coil=M_C current=4.884931233880587 color=1,0,1,1
+solenoid MD7_4 coil=M_C current=5.766210730565491 color=1,0,1,1
 place MD7_4 z=44634.48537000004
-solenoid MD7_5 coil=M_C current=-4.395571504612081 color=1,0,1,1
+solenoid MD7_5 coil=M_C current=-1.435405652323542 color=1,0,1,1
 place MD7_5 z=45184.48537000003
-solenoid MD7_6 coil=M_C current=4.544039716805647 color=1,0,1,1
+solenoid MD7_6 coil=M_C current=1.4837520387567544 color=1,0,1,1
 place MD7_6 z=45734.48537000004
-solenoid MD7_7 coil=M_C current=-5.391725212729169 color=1,0,1,1
+solenoid MD7_7 coil=M_C current=-6.353401773155643 color=1,0,1,1
 place MD7_7 z=46284.48537000004
-solenoid MD7_8 coil=M_C current=-2.5992222312839557 color=1,0,1,1
+solenoid MD7_8 coil=M_C current=3.0448587932526117 color=1,0,1,1
 place MD7_8 z=46834.48537000004
-solenoid MD7_9 coil=M_C current=-8.570682934969941 color=1,0,1,1
+solenoid MD7_9 coil=M_C current=-8.718970174230073 color=1,0,1,1
 place MD7_9 z=47384.48537000004
-solenoid MD7_10 coil=M_C current=-16.704990621691717 color=1,0,1,1
+solenoid MD7_10 coil=M_C current=-25.05835551688554 color=1,0,1,1
 place MD7_10 z=47934.48537000003
-solenoid MD8_1 coil=M_C current=-14.394132387771963 color=1,0,1,1
+solenoid MD8_1 coil=M_C current=-14.065541359885327 color=1,0,1,1
 place MD8_1 z=48750.97044000005
-solenoid MD8_2 coil=M_C current=-7.23616693264233 color=1,0,1,1
+solenoid MD8_2 coil=M_C current=-7.259430396503691 color=1,0,1,1
 place MD8_2 z=49300.97044000005
-solenoid MD8_3 coil=M_C current=1.4681628736846626 color=1,0,1,1
+solenoid MD8_3 coil=M_C current=2.679276343845793 color=1,0,1,1
 place MD8_3 z=49850.97044000005
-solenoid MD8_4 coil=M_C current=-5.30899071787607 color=1,0,1,1
+solenoid MD8_4 coil=M_C current=-5.1788894096278995 color=1,0,1,1
 place MD8_4 z=50400.97044000004
-solenoid MD8_5 coil=M_C current=3.141879696545572 color=1,0,1,1
+solenoid MD8_5 coil=M_C current=3.424176156215072 color=1,0,1,1
 place MD8_5 z=50950.97044000004
-solenoid MD8_6 coil=M_C current=-3.330631501002087 color=1,0,1,1
+solenoid MD8_6 coil=M_C current=-3.631949052213325 color=1,0,1,1
 place MD8_6 z=51500.97044000005
-solenoid MD8_7 coil=M_C current=6.33327853588054 color=1,0,1,1
+solenoid MD8_7 coil=M_C current=6.187558026630588 color=1,0,1,1
 place MD8_7 z=52050.97044000005
-solenoid MD8_8 coil=M_C current=-1.8623889522327863 color=1,0,1,1
+solenoid MD8_8 coil=M_C current=-3.4041113090165473 color=1,0,1,1
 place MD8_8 z=52600.97044000005
-solenoid MD8_9 coil=M_C current=9.722205839459722 color=1,0,1,1
+solenoid MD8_9 coil=M_C current=9.769289966593849 color=1,0,1,1
 place MD8_9 z=53150.97044000004
-solenoid MD8_10 coil=M_C current=20.393474897720235 color=1,0,1,1
+solenoid MD8_10 coil=M_C current=19.956142708836946 color=1,0,1,1
 place MD8_10 z=53700.97044000004
-solenoid MD9_1 coil=M_C current=12.610635901127461 color=1,0,1,1
+solenoid MD9_1 coil=M_C current=12.571291538901772 color=1,0,1,1
 place MD9_1 z=54532.173280000046
-solenoid MD9_2 coil=M_C current=5.8670984367245484 color=1,0,1,1
+solenoid MD9_2 coil=M_C current=5.910621386188127 color=1,0,1,1
 place MD9_2 z=55082.173280000046
-solenoid MD9_3 coil=M_C current=1.9922368276488815 color=1,0,1,1
+solenoid MD9_3 coil=M_C current=1.8314745905820387 color=1,0,1,1
 place MD9_3 z=55632.173280000046
-solenoid MD9_4 coil=M_C current=3.8436728924495274 color=1,0,1,1
+solenoid MD9_4 coil=M_C current=3.7821994058676682 color=1,0,1,1
 place MD9_4 z=56182.173280000046
-solenoid MD9_5 coil=M_C current=-4.080466881166097 color=1,0,1,1
+solenoid MD9_5 coil=M_C current=-4.136115967328053 color=1,0,1,1
 place MD9_5 z=56732.17328000004
-solenoid MD9_6 coil=M_C current=4.1918241676262324 color=1,0,1,1
+solenoid MD9_6 coil=M_C current=4.251062715944652 color=1,0,1,1
 place MD9_6 z=57282.173280000046
-solenoid MD9_7 coil=M_C current=-4.163960083352258 color=1,0,1,1
+solenoid MD9_7 coil=M_C current=-4.104075427321471 color=1,0,1,1
 place MD9_7 z=57832.173280000046
-solenoid MD9_8 coil=M_C current=-2.277042780576614 color=1,0,1,1
+solenoid MD9_8 coil=M_C current=-2.097966231975599 color=1,0,1,1
 place MD9_8 z=58382.173280000046
-solenoid MD9_9 coil=M_C current=-7.075611891057911 color=1,0,1,1
+solenoid MD9_9 coil=M_C current=-7.152522244648613 color=1,0,1,1
 place MD9_9 z=58932.173280000046
-solenoid MD9_10 coil=M_C current=-15.021587747292402 color=1,0,1,1
+solenoid MD9_10 coil=M_C current=-15.080561311948998 color=1,0,1,1
 place MD9_10 z=59482.17328000004
                 
 pillbox rf1_1 innerLength=250  maxGradient=35 frequency=0.1 innerRadius=160 phaseAcc=0  win1Thick=0 win2Thick=0 color=1,0.5,0.5,1
@@ -555,8 +555,8 @@ place rf9_9 z=59207.17328000004
 param kinetic_energy=123.4874061
 param ref_p=203.33247877337413
 
-zntuple output file=2208_Ver0.00_MatchingCell10_1000.txt format=FOR009.DAT zloop=0:$cell_end:$zstep referenceParticle=1
+zntuple output file=260126_Ver1.00_emit30um_10000.txt format=FOR009.DAT zloop=0:$cell_end:$zstep referenceParticle=1
 reference particle=mu+ beamZ=0 referenceMomentum=$ref_p beamX=0.0 beamY=0.0 beamXp=0.0 beamYp=0.0 noEfield=0 noEloss=0
-beam ascii file=050625BeamInput_10000_4.04124T.txt beamZ=0.0 beamX=0.0 beamY=0.0 beamXp=0.0 beamYp=0.0 lastEvent=1000 # user provided file with particle data
+beam ascii file=050625BeamInput_10000_4.04124T.txt beamZ=0.0 beamX=0.0 beamY=0.0 beamXp=0.0 beamYp=0.0 lastEvent=10000 # user provided file with particle data
 trackcuts keep=mu+
 

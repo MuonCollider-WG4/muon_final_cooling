@@ -18,3 +18,15 @@ __pycache__/
 g4bl_log.txt
 matched_lattice_10cell - spare.ipynb
 gifs/
+050625BeamInput_momentumscan.txt
+230126_Ver1_emit30um_10000.txt
+230126_Ver1_emit30um_1000_step1.txt
+2301_Ver1_leapfrog_flip_1000.txt
+2301_Ver1_noleapfrog_flip_1000.txt
+2301_Ver1_realabs_1000.txt
+260126_Ver1.00_emit30um_1000.txt
+260126_Ver1.00_emit30um_10000.txt
+270126_BeamInput_10000_4.004612706565828T.txt
+270126_BeamInput_10000_40T.txt
+Cell10_leapfrog_230126.g4bl
+Cell10_realabs_290126.g4bl
