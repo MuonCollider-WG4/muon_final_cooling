@@ -1,0 +1,1027 @@
+# FC_Lattice_v1.g4bl  --  final cooling lattice, 10 cells
+# Author -- Bernd Stechauner -- CERN -- 27/11/2026
+#============================================================
+# Visualization
+#============================================================
+g4ui when=4 "/vis/viewer/set/background 1 1 1"
+fieldlines exit=0 center=1,1,1 nLines=0 color=0.016,0.969,0.843,0.4
+
+#============================================================
+# Window materials
+#============================================================
+# LiH window
+param LiH_thickness=5
+material Li6 Z=3 A=6 density=0.539
+material Li7 Z=3 A=7 density=0.534
+material LiH Li6,0.814 Li7,0.043 H,0.143 density=0.69
+tubs Window_LiH length=5 material=LiH innerRadius=0.0 outerRadius=25 color=0.5,0.5,0.5,0.3
+
+# Si3N4 window
+param Si3N4_thickness=0.003
+material Si3N4 Si,0.632 N,0.368 density=3.17
+tubs Window_Si3N4 length=$Si3N4_thickness material=Si3N4 innerRadius=0.0 outerRadius=25 color=0.5,0.5,0.5,0.8
+
+#============================================================
+# Cell 0
+#============================================================
+
+# lens
+coil L1_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L1 coil=L1_C current=20.0 color=0.929,0.616,0.035,0.3
+place L1 z=0
+
+# matching, upstream
+coil MU1_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU1 coil=MU1_C current=21.818632057034826 color=0.667,0.247,0.71,0.3
+place MU1 z=400
+coil MU2_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU2 coil=MU2_C current=40.13576770402187 color=0.667,0.247,0.71,0.3
+place MU2 z=600
+coil MU3_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU3 coil=MU3_C current=7.104350001850029 color=0.667,0.247,0.71,0.3
+place MU3 z=800
+coil MU4_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU4 coil=MU4_C current=86.31346945179524 color=0.667,0.247,0.71,0.3
+place MU4 z=1000
+
+# main solenoid + correctors
+coil H1corrU1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H1corrU1 coil=H1corrU1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H1corrU1 z=1106
+coil H1corrU2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H1corrU2 coil=H1corrU2_C current=535.3 color=0.839,0.125,0.173,0.3
+place H1corrU2 z=1118
+coil H1corrU3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H1corrU3 coil=H1corrU3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H1corrU3 z=1130
+coil H1_C innerRadius=30 outerRadius=90 length=1228 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H1 coil=H1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H1 z=1750
+coil H1corrD3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H1corrD3 coil=H1corrD3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H1corrD3 z=2370
+coil H1corrD2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H1corrD2 coil=H1corrD2_C current=535.3 color=0.839,0.125,0.173,0.3
+place H1corrD2 z=2382
+coil H1corrD1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H1corrD1 coil=H1corrD1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H1corrD1 z=2394
+
+# matching, downstream
+coil MD1_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD1 coil=MD1_C current=36.25718204825449 color=0.667,0.247,0.71,0.3
+place MD1 z=2600
+coil MD2_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD2 coil=MD2_C current=1.612141150997354 color=0.667,0.247,0.71,0.3
+place MD2 z=2800
+coil MD3_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD3 coil=MD3_C current=30.355897170881743 color=0.667,0.247,0.71,0.3
+place MD3 z=3000
+coil MD4_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD4 coil=MD4_C current=-8.668801058470006 color=0.667,0.247,0.71,0.3
+place MD4 z=3200
+coil MD5_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD5 coil=MD5_C current=-29.565108157835542 color=0.667,0.247,0.71,0.3
+place MD5 z=3400
+coil MD6_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD6 coil=MD6_C current=-12.572455023931173 color=0.667,0.247,0.71,0.3
+place MD6 z=3600
+
+# LH2 absorber + LiH windows
+material LH_Abs0 Z=1 A=1.0079 density=0.04849292528752496
+param abs_len=1191.4
+param abs_pos=1750.0
+tubs A0 length=$abs_len material=LH_Abs0 innerRadius=0.0 outerRadius=25 color=0.655,0.871,0.71,0.35
+place A0 z=$abs_pos
+place Window_LiH z=$abs_pos-$abs_len*0.5-$LiH_thickness*0.5
+place Window_LiH z=$abs_pos+$abs_len*0.5+$LiH_thickness*0.5
+
+#============================================================
+# Cell 1
+#============================================================
+
+# lens
+coil L2_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L2 coil=L2_C current=-20.0 color=0.929,0.616,0.035,0.3
+place L2 z=4050
+
+# matching, upstream
+coil MU5_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU5 coil=MU5_C current=-24.872741530716148 color=0.667,0.247,0.71,0.3
+place MU5 z=4450
+coil MU6_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU6 coil=MU6_C current=-17.127238969743114 color=0.667,0.247,0.71,0.3
+place MU6 z=4650
+coil MU7_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU7 coil=MU7_C current=-18.270453909427523 color=0.667,0.247,0.71,0.3
+place MU7 z=4850
+coil MU8_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU8 coil=MU8_C current=-40.25166665990808 color=0.667,0.247,0.71,0.3
+place MU8 z=5050
+
+# main solenoid + correctors
+coil H2corrU1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H2corrU1 coil=H2corrU1_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H2corrU1 z=5156
+coil H2corrU2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H2corrU2 coil=H2corrU2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H2corrU2 z=5168
+coil H2corrU3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H2corrU3 coil=H2corrU3_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H2corrU3 z=5180
+coil H2_C innerRadius=30 outerRadius=90 length=428 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H2 coil=H2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H2 z=5400
+coil H2corrD3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H2corrD3 coil=H2corrD3_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H2corrD3 z=5620
+coil H2corrD2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H2corrD2 coil=H2corrD2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H2corrD2 z=5632
+coil H2corrD1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H2corrD1 coil=H2corrD1_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H2corrD1 z=5644
+
+# matching, downstream
+coil MD7_C innerRadius=200 outerRadius=400 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD7 coil=MD7_C current=-39.84701197762112 color=0.667,0.247,0.71,0.3
+place MD7 z=5890
+coil MD8_C innerRadius=200 outerRadius=400 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD8 coil=MD8_C current=-16.338311948652994 color=0.667,0.247,0.71,0.3
+place MD8 z=6420
+coil MD9_C innerRadius=200 outerRadius=400 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD9 coil=MD9_C current=-19.040848165561815 color=0.667,0.247,0.71,0.3
+place MD9 z=6950
+coil MD10_C innerRadius=200 outerRadius=400 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD10 coil=MD10_C current=-12.208478993088754 color=0.667,0.247,0.71,0.3
+place MD10 z=7480
+coil MD11_C innerRadius=200 outerRadius=400 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD11 coil=MD11_C current=-20.579806849564093 color=0.667,0.247,0.71,0.3
+place MD11 z=8010
+coil MD12_C innerRadius=200 outerRadius=400 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD12 coil=MD12_C current=10.159869769241837 color=0.667,0.247,0.71,0.3
+place MD12 z=8540
+coil MD13_C innerRadius=200 outerRadius=400 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD13 coil=MD13_C current=31.82486347572172 color=0.667,0.247,0.71,0.3
+place MD13 z=9070
+
+# LH2 absorber + LiH windows
+material LH_Abs1 Z=1 A=1.0079 density=0.039871555146714165
+param abs_len=355.14039891084946
+param abs_pos=5400.000000000001
+tubs A1 length=$abs_len material=LH_Abs1 innerRadius=0.0 outerRadius=25 color=0.655,0.871,0.71,0.35
+place A1 z=$abs_pos
+place Window_LiH z=$abs_pos-$abs_len*0.5-$LiH_thickness*0.5
+place Window_LiH z=$abs_pos+$abs_len*0.5+$LiH_thickness*0.5
+
+# RF
+param RF_start_1=6155.000000000001
+param RF_drift_1=280
+
+param rf_len1_1=250        #cavity length in mm
+param grad1_1=7.0        #gradient in MV/m
+param freq1_1=0.070        #RF frequency in GHz
+param radius_cav1_1=150
+param iris_cav1_1=75
+param Phase_1=38
+pillbox Acc_1 innerLength=$rf_len1_1 maxGradient=$grad1_1 frequency=$freq1_1 innerRadius=$radius_cav1_1 irisRadius=$iris_cav1_1 phaseAcc=$Phase_1 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+param grad2_1=2.5       #gradient in MV/m
+param freq2_1=0.070        #RF frequency in GHz
+param Phase1_1=0
+param radius_cav2_1=150
+pillbox Acc1_1 innerLength=$rf_len1_1 maxGradient=$grad2_1 frequency=$freq2_1 innerRadius=$radius_cav2_1 irisRadius=$iris_cav1_1 phaseAcc=$Phase1_1 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+do i 0 3
+    place Acc_1 z=$RF_start_1+($RF_drift_1+$rf_len1_1)*$i
+enddo
+
+param startRF1_1=$RF_start_1+($RF_drift_1+$rf_len1_1)*4
+
+do j 0 2
+    place Acc1_1 z=$startRF1_1+($RF_drift_1+$rf_len1_1)*$j
+enddo
+
+#============================================================
+# Cell 2
+#============================================================
+
+# lens
+coil L3_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L3 coil=L3_C current=20.0 color=0.929,0.616,0.035,0.3
+place L3 z=9850
+
+# matching, upstream
+coil MU9_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU9 coil=MU9_C current=25.201989945345915 color=0.667,0.247,0.71,0.3
+place MU9 z=10250
+coil MU10_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU10 coil=MU10_C current=12.608754915543328 color=0.667,0.247,0.71,0.3
+place MU10 z=10450
+coil MU11_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU11 coil=MU11_C current=20.376605827571375 color=0.667,0.247,0.71,0.3
+place MU11 z=10650
+coil MU12_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU12 coil=MU12_C current=31.21015486497253 color=0.667,0.247,0.71,0.3
+place MU12 z=10850
+
+# main solenoid + correctors
+coil H3corrU1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H3corrU1 coil=H3corrU1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H3corrU1 z=10956
+coil H3corrU2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H3corrU2 coil=H3corrU2_C current=535.3 color=0.839,0.125,0.173,0.3
+place H3corrU2 z=10968
+coil H3corrU3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H3corrU3 coil=H3corrU3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H3corrU3 z=10980
+coil H3_C innerRadius=30 outerRadius=90 length=328 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H3 coil=H3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H3 z=11150
+coil H3corrD3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H3corrD3 coil=H3corrD3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H3corrD3 z=11320
+coil H3corrD2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H3corrD2 coil=H3corrD2_C current=535.3 color=0.839,0.125,0.173,0.3
+place H3corrD2 z=11332
+coil H3corrD1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H3corrD1 coil=H3corrD1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H3corrD1 z=11344
+
+# matching, downstream
+coil MD14_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD14 coil=MD14_C current=25.717602230769394 color=0.667,0.247,0.71,0.3
+place MD14 z=11550
+coil MD15_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD15 coil=MD15_C current=-0.37199330648560963 color=0.667,0.247,0.71,0.3
+place MD15 z=11750
+coil MD16_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD16 coil=MD16_C current=44.808904395420555 color=0.667,0.247,0.71,0.3
+place MD16 z=11950
+coil MD17_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD17 coil=MD17_C current=-41.51001170283459 color=0.667,0.247,0.71,0.3
+place MD17 z=12150
+
+# LH2 absorber + LiH windows
+material LH_Abs2 Z=1 A=1.0079 density=0.03289219641564913
+param abs_len=300.0
+param abs_pos=11150.000000000002
+tubs A2 length=$abs_len material=LH_Abs2 innerRadius=0.0 outerRadius=25 color=0.655,0.871,0.71,0.35
+place A2 z=$abs_pos
+place Window_LiH z=$abs_pos-$abs_len*0.5-$LiH_thickness*0.5
+place Window_LiH z=$abs_pos+$abs_len*0.5+$LiH_thickness*0.5
+
+#============================================================
+# Cell 3
+#============================================================
+
+# lens
+coil L4_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L4 coil=L4_C current=-20.0 color=0.929,0.616,0.035,0.3
+place L4 z=12600
+
+# matching, upstream
+coil MU13_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU13 coil=MU13_C current=-18.699256569294064 color=0.667,0.247,0.71,0.3
+place MU13 z=13000
+coil MU14_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU14 coil=MU14_C current=-9.500399988745762 color=0.667,0.247,0.71,0.3
+place MU14 z=13200
+coil MU15_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU15 coil=MU15_C current=-16.358914614925126 color=0.667,0.247,0.71,0.3
+place MU15 z=13400
+coil MU16_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU16 coil=MU16_C current=-21.32833604693414 color=0.667,0.247,0.71,0.3
+place MU16 z=13600
+
+# main solenoid + correctors
+coil H4corrU1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H4corrU1 coil=H4corrU1_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H4corrU1 z=13706
+coil H4corrU2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H4corrU2 coil=H4corrU2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H4corrU2 z=13718
+coil H4corrU3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H4corrU3 coil=H4corrU3_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H4corrU3 z=13730
+coil H4_C innerRadius=30 outerRadius=90 length=928 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H4 coil=H4_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H4 z=14200
+coil H4corrD3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H4corrD3 coil=H4corrD3_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H4corrD3 z=14670
+coil H4corrD2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H4corrD2 coil=H4corrD2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H4corrD2 z=14682
+coil H4corrD1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H4corrD1 coil=H4corrD1_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H4corrD1 z=14694
+
+# matching, downstream
+coil MD18_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD18 coil=MD18_C current=-12.690019806405891 color=0.667,0.247,0.71,0.3
+place MD18 z=15000
+coil MD19_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD19 coil=MD19_C current=10.603112391271276 color=0.667,0.247,0.71,0.3
+place MD19 z=15650
+coil MD20_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD20 coil=MD20_C current=2.2155137920805608 color=0.667,0.247,0.71,0.3
+place MD20 z=16300
+coil MD21_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD21 coil=MD21_C current=5.195083807732038 color=0.667,0.247,0.71,0.3
+place MD21 z=16950
+coil MD22_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD22 coil=MD22_C current=3.9109238029421505 color=0.667,0.247,0.71,0.3
+place MD22 z=17600
+coil MD23_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD23 coil=MD23_C current=9.163479677654971 color=0.667,0.247,0.71,0.3
+place MD23 z=18250
+coil MD24_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD24 coil=MD24_C current=-8.15225801322465 color=0.667,0.247,0.71,0.3
+place MD24 z=18900
+coil MD25_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD25 coil=MD25_C current=13.114967761713142 color=0.667,0.247,0.71,0.3
+place MD25 z=19550
+
+# LH2 absorber + Si3N4 windows
+material LH_Abs3 Z=1 A=1.0079 density=0.006408609090007966
+param abs_len=939.0493187332978
+param abs_pos=14200.000000000002
+tubs A3 length=$abs_len material=LH_Abs3 innerRadius=0.0 outerRadius=25 color=0.28,0.61,0.77,0.35
+place A3 z=$abs_pos
+place Window_Si3N4 z=$abs_pos-$abs_len*0.5-$Si3N4_thickness*0.5
+place Window_Si3N4 z=$abs_pos+$abs_len*0.5+$Si3N4_thickness*0.5
+
+# RF
+param RF_start_3=15325.000000000002
+param RF_drift_3=400
+
+param rf_len1_3=250 #cavity length in mm
+param grad1_3=5 #gradient in MV/m
+param freq1_3=0.03 #RF frequency in GHz
+param radius_cav1_3=500
+param iris_cav1_3=75
+param Phase_3=0.0
+pillbox Acc_3 innerLength=$rf_len1_3 maxGradient=$grad1_3 frequency=$freq1_3 innerRadius=$radius_cav1_3 irisRadius=$iris_cav1_3 phaseAcc=$Phase_3 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+param Phase1_3=90.0
+param grad2_3=6.0 #gradient in MV/m
+param freq2_3=0.01 #RF frequency in GHz
+param radius_cav2_3=900
+pillbox Acc1_3 innerLength=$rf_len1_3 maxGradient=$grad2_3 frequency=$freq2_3 innerRadius=$radius_cav2_3 irisRadius=$iris_cav1_3 phaseAcc=$Phase1_3 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+do i 0 3
+    place Acc_3 z=$RF_start_3+($rf_len1_3+$RF_drift_3)*$i
+enddo
+
+param StartNewRF_3=$RF_start_3+($rf_len1_3+$RF_drift_3)*4
+
+do j 0 3
+    place Acc1_3 z=$StartNewRF_3+($rf_len1_3+$RF_drift_3)*$j
+enddo
+
+#============================================================
+# Cell 4
+#============================================================
+
+# lens
+coil L5_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L5 coil=L5_C current=20.0 color=0.929,0.616,0.035,0.3
+place L5 z=20450
+
+# matching, upstream
+coil MU17_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU17 coil=MU17_C current=17.90888629410946 color=0.667,0.247,0.71,0.3
+place MU17 z=20850
+coil MU18_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU18 coil=MU18_C current=9.42114926942246 color=0.667,0.247,0.71,0.3
+place MU18 z=21050
+coil MU19_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU19 coil=MU19_C current=15.735856220616085 color=0.667,0.247,0.71,0.3
+place MU19 z=21250
+coil MU20_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU20 coil=MU20_C current=21.03288767364817 color=0.667,0.247,0.71,0.3
+place MU20 z=21450
+
+# main solenoid + correctors
+coil H5corrU1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H5corrU1 coil=H5corrU1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H5corrU1 z=21556
+coil H5corrU2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H5corrU2 coil=H5corrU2_C current=535.3 color=0.839,0.125,0.173,0.3
+place H5corrU2 z=21568
+coil H5corrU3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H5corrU3 coil=H5corrU3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H5corrU3 z=21580
+coil H5_C innerRadius=30 outerRadius=90 length=828 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H5 coil=H5_C current=535.3 color=0.839,0.125,0.173,0.3
+place H5 z=22000
+coil H5corrD3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H5corrD3 coil=H5corrD3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H5corrD3 z=22420
+coil H5corrD2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H5corrD2 coil=H5corrD2_C current=535.3 color=0.839,0.125,0.173,0.3
+place H5corrD2 z=22432
+coil H5corrD1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H5corrD1 coil=H5corrD1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H5corrD1 z=22444
+
+# matching, downstream
+coil MD26_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD26 coil=MD26_C current=15.51765503091534 color=0.667,0.247,0.71,0.3
+place MD26 z=22650
+coil MD27_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD27 coil=MD27_C current=3.4065002107329145 color=0.667,0.247,0.71,0.3
+place MD27 z=22850
+coil MD28_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD28 coil=MD28_C current=21.537363603216143 color=0.667,0.247,0.71,0.3
+place MD28 z=23050
+coil MD29_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD29 coil=MD29_C current=-24.833273965733078 color=0.667,0.247,0.71,0.3
+place MD29 z=23250
+coil MD30_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD30 coil=MD30_C current=0.6237836805961514 color=0.667,0.247,0.71,0.3
+place MD30 z=23450
+coil MD31_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD31 coil=MD31_C current=-14.538899525276443 color=0.667,0.247,0.71,0.3
+place MD31 z=23650
+
+# LH2 absorber + Si3N4 windows
+material LH_Abs4 Z=1 A=1.0079 density=0.006086553075076938
+param abs_len=814.2539691789927
+param abs_pos=22000.000000000004
+tubs A4 length=$abs_len material=LH_Abs4 innerRadius=0.0 outerRadius=25 color=0.28,0.61,0.77,0.35
+place A4 z=$abs_pos
+place Window_Si3N4 z=$abs_pos-$abs_len*0.5-$Si3N4_thickness*0.5
+place Window_Si3N4 z=$abs_pos+$abs_len*0.5+$Si3N4_thickness*0.5
+
+#============================================================
+# Cell 5
+#============================================================
+
+# lens
+coil L6_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L6 coil=L6_C current=-20.0 color=0.929,0.616,0.035,0.3
+place L6 z=24100
+
+# matching, upstream
+coil MU21_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU21 coil=MU21_C current=-13.142831213256146 color=0.667,0.247,0.71,0.3
+place MU21 z=24500
+coil MU22_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU22 coil=MU22_C current=-8.652125315009147 color=0.667,0.247,0.71,0.3
+place MU22 z=24700
+coil MU23_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU23 coil=MU23_C current=-11.869872826757696 color=0.667,0.247,0.71,0.3
+place MU23 z=24900
+coil MU24_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU24 coil=MU24_C current=-18.685535240156465 color=0.667,0.247,0.71,0.3
+place MU24 z=25100
+
+# main solenoid + correctors
+coil H6corrU1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H6corrU1 coil=H6corrU1_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H6corrU1 z=25206
+coil H6corrU2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H6corrU2 coil=H6corrU2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H6corrU2 z=25218
+coil H6corrU3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H6corrU3 coil=H6corrU3_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H6corrU3 z=25230
+coil H6_C innerRadius=30 outerRadius=90 length=628 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H6 coil=H6_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H6 z=25550
+coil H6corrD3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H6corrD3 coil=H6corrD3_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H6corrD3 z=25870
+coil H6corrD2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H6corrD2 coil=H6corrD2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H6corrD2 z=25882
+coil H6corrD1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H6corrD1 coil=H6corrD1_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H6corrD1 z=25894
+
+# matching, downstream
+coil MD32_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD32 coil=MD32_C current=-75.39027882483896 color=0.667,0.247,0.71,0.3
+place MD32 z=26200
+coil MD33_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD33 coil=MD33_C current=-5.514469697156408 color=0.667,0.247,0.71,0.3
+place MD33 z=26850
+coil MD34_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD34 coil=MD34_C current=-5.162824391436629 color=0.667,0.247,0.71,0.3
+place MD34 z=27500
+coil MD35_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD35 coil=MD35_C current=-2.463163337573614 color=0.667,0.247,0.71,0.3
+place MD35 z=28150
+coil MD36_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD36 coil=MD36_C current=-4.765621072493964 color=0.667,0.247,0.71,0.3
+place MD36 z=28800
+coil MD37_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD37 coil=MD37_C current=-3.4561655749799125 color=0.667,0.247,0.71,0.3
+place MD37 z=29450
+coil MD38_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD38 coil=MD38_C current=-10.789459940287923 color=0.667,0.247,0.71,0.3
+place MD38 z=30100
+coil MD39_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD39 coil=MD39_C current=9.811133320343597 color=0.667,0.247,0.71,0.3
+place MD39 z=30750
+coil MD40_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD40 coil=MD40_C current=5.9468836955616275 color=0.667,0.247,0.71,0.3
+place MD40 z=31400
+coil MD41_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD41 coil=MD41_C current=3.117268033702268 color=0.667,0.247,0.71,0.3
+place MD41 z=32050
+coil MD42_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD42 coil=MD42_C current=5.561206120701679 color=0.667,0.247,0.71,0.3
+place MD42 z=32700
+coil MD43_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD43 coil=MD43_C current=7.129420901106203 color=0.667,0.247,0.71,0.3
+place MD43 z=33350
+coil MD44_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD44 coil=MD44_C current=-1.9252524127309951 color=0.667,0.247,0.71,0.3
+place MD44 z=34000
+coil MD45_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD45 coil=MD45_C current=5.713654355613551 color=0.667,0.247,0.71,0.3
+place MD45 z=34650
+coil MD46_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD46 coil=MD46_C current=9.149856996182118 color=0.667,0.247,0.71,0.3
+place MD46 z=35300
+
+# LH2 absorber + Si3N4 windows
+material LH_Abs5 Z=1 A=1.0079 density=0.004119087383430803
+param abs_len=601.589568108668
+param abs_pos=25550.000000000004
+tubs A5 length=$abs_len material=LH_Abs5 innerRadius=0.0 outerRadius=25 color=0.28,0.61,0.77,0.35
+place A5 z=$abs_pos
+place Window_Si3N4 z=$abs_pos-$abs_len*0.5-$Si3N4_thickness*0.5
+place Window_Si3N4 z=$abs_pos+$abs_len*0.5+$Si3N4_thickness*0.5
+
+# RF
+param RF_start_5=26525.000000000004
+param RF_drift_5=400
+
+param rf_len1_5=250 #cavity length in mm
+param grad1_5=4.5 #gradient in MV/m
+param freq1_5=0.01 #RF frequency in GHz
+param radius_cav1_5=900
+param iris_cav1_5=75
+param Phase_5=0
+pillbox Acc_5 innerLength=$rf_len1_5 maxGradient=$grad1_5 frequency=$freq1_5 innerRadius=$radius_cav1_5 irisRadius=$iris_cav1_5 phaseAcc=$Phase_5 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+param grad2_5=6
+param freq2_5=0.01 #RF frequency in GHz
+param radius_cav2_5=900
+param Phase1_5=90
+pillbox Acc1_5 innerLength=$rf_len1_5 maxGradient=$grad2_5 frequency=$freq2_5 innerRadius=$radius_cav2_5 irisRadius=$iris_cav1_5 phaseAcc=$Phase1_5 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+param grad3_5=-2
+param freq3_5=0.03 #RF frequency in GHz
+param radius_cav2_5=500
+pillbox Acc2_5 innerLength=$rf_len1_5 maxGradient=$grad3_5 frequency=$freq3_5 innerRadius=$radius_cav2_5 irisRadius=$iris_cav1_5 phaseAcc=$Phase1_5 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+
+do i 0 3
+    place Acc_5 z=$RF_start_5+($rf_len1_5+$RF_drift_5)*($i)
+enddo
+
+param StartNewRF_5=$RF_start_5+($rf_len1_5+$RF_drift_5)*4
+
+do j 0 2
+    place Acc1_5 z=$StartNewRF_5+($rf_len1_5+$RF_drift_5)*($j*2+0)
+    place Acc2_5 z=$StartNewRF_5+($rf_len1_5+$RF_drift_5)*($j*2+1)
+enddo
+
+param StartNewRF1_5=$StartNewRF_5+($rf_len1_5+$RF_drift_5)*6
+
+do k 0 4
+    place Acc1_5 z=$StartNewRF1_5+($rf_len1_5+$RF_drift_5)*$k
+enddo
+
+#============================================================
+# Cell 6
+#============================================================
+
+# lens
+coil L7_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L7 coil=L7_C current=20.0 color=0.929,0.616,0.035,0.3
+place L7 z=36200
+
+# matching, upstream
+coil MU25_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU25 coil=MU25_C current=16.927401555781962 color=0.667,0.247,0.71,0.3
+place MU25 z=36600
+coil MU26_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU26 coil=MU26_C current=8.861205685482108 color=0.667,0.247,0.71,0.3
+place MU26 z=36800
+coil MU27_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU27 coil=MU27_C current=14.942600126211865 color=0.667,0.247,0.71,0.3
+place MU27 z=37000
+coil MU28_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU28 coil=MU28_C current=19.71104830930645 color=0.667,0.247,0.71,0.3
+place MU28 z=37200
+
+# main solenoid + correctors
+coil H7corrU1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H7corrU1 coil=H7corrU1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H7corrU1 z=37306
+coil H7corrU2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H7corrU2 coil=H7corrU2_C current=535.3 color=0.839,0.125,0.173,0.3
+place H7corrU2 z=37318
+coil H7corrU3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H7corrU3 coil=H7corrU3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H7corrU3 z=37330
+coil H7_C innerRadius=30 outerRadius=90 length=1228 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H7 coil=H7_C current=535.3 color=0.839,0.125,0.173,0.3
+place H7 z=37950
+coil H7corrD3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H7corrD3 coil=H7corrD3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H7corrD3 z=38570
+coil H7corrD2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H7corrD2 coil=H7corrD2_C current=535.3 color=0.839,0.125,0.173,0.3
+place H7corrD2 z=38582
+coil H7corrD1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H7corrD1 coil=H7corrD1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H7corrD1 z=38594
+
+# matching, downstream
+coil MD47_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD47 coil=MD47_C current=10.505083266576431 color=0.667,0.247,0.71,0.3
+place MD47 z=38800
+coil MD48_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD48 coil=MD48_C current=8.055603067866436 color=0.667,0.247,0.71,0.3
+place MD48 z=39000
+coil MD49_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD49 coil=MD49_C current=0.1544147904043192 color=0.667,0.247,0.71,0.3
+place MD49 z=39200
+coil MD50_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD50 coil=MD50_C current=21.895074111582353 color=0.667,0.247,0.71,0.3
+place MD50 z=39400
+coil MD51_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD51 coil=MD51_C current=-14.771636368621882 color=0.667,0.247,0.71,0.3
+place MD51 z=39600
+coil MD52_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD52 coil=MD52_C current=-9.519061573260267 color=0.667,0.247,0.71,0.3
+place MD52 z=39800
+
+# LH2 absorber + Si3N4 windows
+material LH_Abs6 Z=1 A=1.0079 density=0.0045981430576771875
+param abs_len=1231.801605333533
+param abs_pos=37950.0
+tubs A6 length=$abs_len material=LH_Abs6 innerRadius=0.0 outerRadius=25 color=0.28,0.61,0.77,0.35
+place A6 z=$abs_pos
+place Window_Si3N4 z=$abs_pos-$abs_len*0.5-$Si3N4_thickness*0.5
+place Window_Si3N4 z=$abs_pos+$abs_len*0.5+$Si3N4_thickness*0.5
+
+#============================================================
+# Cell 7
+#============================================================
+
+# lens
+coil L8_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L8 coil=L8_C current=-20.0 color=0.929,0.616,0.035,0.3
+place L8 z=40250
+
+# matching, upstream
+coil MU29_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU29 coil=MU29_C current=-12.220458129761536 color=0.667,0.247,0.71,0.3
+place MU29 z=40650
+coil MU30_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU30 coil=MU30_C current=-8.259541772696862 color=0.667,0.247,0.71,0.3
+place MU30 z=40850
+coil MU31_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU31 coil=MU31_C current=-11.030176074284196 color=0.667,0.247,0.71,0.3
+place MU31 z=41050
+coil MU32_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU32 coil=MU32_C current=-17.428346876651585 color=0.667,0.247,0.71,0.3
+place MU32 z=41250
+
+# main solenoid + correctors
+coil H8corrU1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H8corrU1 coil=H8corrU1_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H8corrU1 z=41356
+coil H8corrU2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H8corrU2 coil=H8corrU2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H8corrU2 z=41368
+coil H8corrU3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H8corrU3 coil=H8corrU3_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H8corrU3 z=41380
+coil H8_C innerRadius=30 outerRadius=90 length=828 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H8 coil=H8_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H8 z=41800
+coil H8corrD3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H8corrD3 coil=H8corrD3_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H8corrD3 z=42220
+coil H8corrD2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H8corrD2 coil=H8corrD2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H8corrD2 z=42232
+coil H8corrD1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H8corrD1 coil=H8corrD1_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H8corrD1 z=42244
+
+# matching, downstream
+coil MD53_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD53 coil=MD53_C current=-5.688417530214901 color=0.667,0.247,0.71,0.3
+place MD53 z=42550
+coil MD54_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD54 coil=MD54_C current=-2.8466889048372543 color=0.667,0.247,0.71,0.3
+place MD54 z=43200
+coil MD55_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD55 coil=MD55_C current=-2.986760915902199 color=0.667,0.247,0.71,0.3
+place MD55 z=43850
+coil MD56_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD56 coil=MD56_C current=3.097006984825586 color=0.667,0.247,0.71,0.3
+place MD56 z=44500
+coil MD57_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD57 coil=MD57_C current=-3.5361762380323536 color=0.667,0.247,0.71,0.3
+place MD57 z=45150
+coil MD58_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD58 coil=MD58_C current=3.4895266972473933 color=0.667,0.247,0.71,0.3
+place MD58 z=45800
+coil MD59_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD59 coil=MD59_C current=-0.2237373187305653 color=0.667,0.247,0.71,0.3
+place MD59 z=46450
+coil MD60_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD60 coil=MD60_C current=-3.253048882236791 color=0.667,0.247,0.71,0.3
+place MD60 z=47100
+coil MD61_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD61 coil=MD61_C current=-3.40448372713284 color=0.667,0.247,0.71,0.3
+place MD61 z=47750
+coil MD62_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD62 coil=MD62_C current=5.2468839861348595 color=0.667,0.247,0.71,0.3
+place MD62 z=48400
+coil MD63_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD63 coil=MD63_C current=-2.68322951756057 color=0.667,0.247,0.71,0.3
+place MD63 z=49050
+coil M12_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid M12 coil=M12_C current=8.122680186371058 color=0.667,0.247,0.71,0.3
+place M12 z=49700
+
+# LH2 absorber + Si3N4 windows
+material LH_Abs7 Z=1 A=1.0079 density=0.003411991561395437
+param abs_len=788.51308732419
+param abs_pos=41800.0
+tubs A7 length=$abs_len material=LH_Abs7 innerRadius=0.0 outerRadius=25 color=0.28,0.61,0.77,0.35
+place A7 z=$abs_pos
+place Window_Si3N4 z=$abs_pos-$abs_len*0.5-$Si3N4_thickness*0.5
+place Window_Si3N4 z=$abs_pos+$abs_len*0.5+$Si3N4_thickness*0.5
+
+# RF
+param RF_start_7=42875.0
+param RF_drift_7=400
+
+param rf_len1_7=250 #cavity length in mm
+param grad1_7=6 #gradient in MV/m
+param freq1_7=0.01 #RF frequency in GHz
+param radius_cav1_7=900
+param iris_cav1_7=75
+param Phase_7=0
+pillbox Acc_7 innerLength=$rf_len1_7 maxGradient=$grad1_7 frequency=$freq1_7 innerRadius=$radius_cav1_7 irisRadius=$iris_cav1_7 phaseAcc=$Phase_7 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+param grad2_7=6 #gradient in MV/m
+param freq2_7=0.01 #RF frequency in GHz
+param radius_cav2_7=500
+param radius_cav3_7=300
+param Phase1_7=90
+pillbox Acc1_7 innerLength=$rf_len1_7 maxGradient=$grad2_7 frequency=$freq2_7 innerRadius=$radius_cav1_7 irisRadius=$iris_cav1_7 phaseAcc=$Phase1_7 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+pillbox Acc2_7 innerLength=$rf_len1_7 maxGradient=$grad2_7*(-1/3.0) frequency=$freq2_7*3 innerRadius=$radius_cav2_7 irisRadius=$iris_cav1_7 phaseAcc=$Phase1_7 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+pillbox Acc3_7 innerLength=$rf_len1_7 maxGradient=$grad2_7*(1/5.0) frequency=$freq2_7*5 innerRadius=$radius_cav3_7 irisRadius=$iris_cav1_7 phaseAcc=$Phase1_7 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+do i 0 1
+    place Acc_7 z=$RF_start_7+($rf_len1_7+$RF_drift_7)*($i)
+enddo
+
+param StartNewRF_7=$RF_start_7+($rf_len1_7+$RF_drift_7)*2
+
+do j 0 2
+    place Acc1_7 z=$StartNewRF_7+($rf_len1_7+$RF_drift_7)*($j*3+0)
+    place Acc2_7 z=$StartNewRF_7+($rf_len1_7+$RF_drift_7)*($j*3+1)
+    place Acc3_7 z=$StartNewRF_7+($rf_len1_7+$RF_drift_7)*($j*3+2)
+enddo
+
+param StartNewRF1_7=$StartNewRF_7+($rf_len1_7+$RF_drift_7)*9
+
+do k 0 0
+    place Acc_7 z=$StartNewRF1_7+($rf_len1_7+$RF_drift_7)*$k
+enddo
+
+#============================================================
+# Cell 8
+#============================================================
+
+# lens
+coil L9_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L9 coil=L9_C current=10.0 color=0.929,0.616,0.035,0.3
+place L9 z=50600
+
+# matching, upstream
+coil MU33_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU33 coil=MU33_C current=3.8531320422502304 color=0.667,0.247,0.71,0.3
+place MU33 z=51000
+coil MU34_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU34 coil=MU34_C current=8.025906554904768 color=0.667,0.247,0.71,0.3
+place MU34 z=51200
+coil MU35_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU35 coil=MU35_C current=7.178792224473987 color=0.667,0.247,0.71,0.3
+place MU35 z=51400
+coil MU36_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU36 coil=MU36_C current=9.726094154762011 color=0.667,0.247,0.71,0.3
+place MU36 z=51600
+
+# main solenoid + correctors
+coil H9corrU1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H9corrU1 coil=H9corrU1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H9corrU1 z=51706
+coil H9corrU2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H9corrU2 coil=H9corrU2_C current=535.3 color=0.839,0.125,0.173,0.3
+place H9corrU2 z=51718
+coil H9corrU3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H9corrU3 coil=H9corrU3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H9corrU3 z=51730
+coil H9_C innerRadius=30 outerRadius=90 length=628 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H9 coil=H9_C current=535.3 color=0.839,0.125,0.173,0.3
+place H9 z=52050
+coil H9corrD3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H9corrD3 coil=H9corrD3_C current=535.3 color=0.839,0.125,0.173,0.3
+place H9corrD3 z=52370
+coil H9corrD2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H9corrD2 coil=H9corrD2_C current=535.3 color=0.839,0.125,0.173,0.3
+place H9corrD2 z=52382
+coil H9corrD1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H9corrD1 coil=H9corrD1_C current=535.3 color=0.839,0.125,0.173,0.3
+place H9corrD1 z=52394
+
+# matching, downstream
+coil MD64_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD64 coil=MD64_C current=22.412250674093855 color=0.667,0.247,0.71,0.3
+place MD64 z=52700
+coil MD65_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD65 coil=MD65_C current=4.028372629971342 color=0.667,0.247,0.71,0.3
+place MD65 z=53350
+coil MD66_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD66 coil=MD66_C current=1.3741222387301149 color=0.667,0.247,0.71,0.3
+place MD66 z=54000
+coil MD67_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD67 coil=MD67_C current=2.9252089963326107 color=0.667,0.247,0.71,0.3
+place MD67 z=54650
+coil MD68_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD68 coil=MD68_C current=-4.648664996831246 color=0.667,0.247,0.71,0.3
+place MD68 z=55300
+coil MD69_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD69 coil=MD69_C current=0.9235533691790961 color=0.667,0.247,0.71,0.3
+place MD69 z=55950
+coil MD70_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD70 coil=MD70_C current=1.6526798263414322 color=0.667,0.247,0.71,0.3
+place MD70 z=56600
+coil MD71_C innerRadius=200 outerRadius=400 length=200 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD71 coil=MD71_C current=-6.566933378439689 color=0.667,0.247,0.71,0.3
+place MD71 z=57250
+
+# LH2 absorber + Si3N4 windows
+material LH_Abs8 Z=1 A=1.0079 density=0.003411991561395437
+param abs_len=375.0
+param abs_pos=52050.0
+tubs A8 length=$abs_len material=LH_Abs8 innerRadius=0.0 outerRadius=25 color=0.28,0.61,0.77,0.35
+place A8 z=$abs_pos
+place Window_Si3N4 z=$abs_pos-$abs_len*0.5-$Si3N4_thickness*0.5
+place Window_Si3N4 z=$abs_pos+$abs_len*0.5+$Si3N4_thickness*0.5
+
+# RF
+param RF_start_8=53025.0
+param RF_drift_8=400
+
+param rf_len1_8=250 #cavity length in mm
+param grad1_8=6 #gradient in MV/m
+param freq1_8=0.01 #RF frequency in GHz
+param radius_cav1_8=900
+param iris_cav1_8=75
+param Phase_8=0
+pillbox Acc_8 innerLength=$rf_len1_8 maxGradient=$grad1_8 frequency=$freq1_8 innerRadius=$radius_cav1_8 irisRadius=$iris_cav1_8 phaseAcc=$Phase_8 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+param grad2_8=6 #gradient in MV/m
+param freq2_8=0.01 #RF frequency in GHz
+param radius_cav2_8=500
+param radius_cav3_8=300
+param Phase1_8=90
+pillbox Acc1_8 innerLength=$rf_len1_8 maxGradient=$grad2_8 frequency=$freq2_8 innerRadius=$radius_cav1_8 irisRadius=$iris_cav1_8 phaseAcc=$Phase1_8 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+pillbox Acc2_8 innerLength=$rf_len1_8 maxGradient=$grad2_8*(-1/3.0) frequency=$freq2_8*3 innerRadius=$radius_cav2_8 irisRadius=$iris_cav1_8 phaseAcc=$Phase1_8 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+pillbox Acc3_8 innerLength=$rf_len1_8 maxGradient=$grad2_8*(1/5.0) frequency=$freq2_8*5 innerRadius=$radius_cav3_8 irisRadius=$iris_cav1_8 phaseAcc=$Phase1_8 win1Thick=0 win2Thick=0 wallThick=1 pipeThick=10 color=0.671,0.098,0.878,0.3
+
+do i 0 1
+    place Acc1_8 z=$RF_start_8+($rf_len1_8+$RF_drift_8)*($i*3+0)
+    place Acc2_8 z=$RF_start_8+($rf_len1_8+$RF_drift_8)*($i*3+1)
+    place Acc3_8 z=$RF_start_8+($rf_len1_8+$RF_drift_8)*($i*3+2)
+enddo
+
+param StartNewRF_8=$RF_start_8+($rf_len1_8+$RF_drift_8)*6
+
+do j 0 0
+    place Acc_8 z=$StartNewRF_8+($rf_len1_8+$RF_drift_8)*$j
+enddo
+
+#============================================================
+# Cell 9
+#============================================================
+
+# lens
+coil L10_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L10 coil=L10_C current=-20.0 color=0.929,0.616,0.035,0.3
+place L10 z=58150
+
+# matching, upstream
+coil MU37_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU37 coil=MU37_C current=-11.263396585058624 color=0.667,0.247,0.71,0.3
+place MU37 z=58550
+coil MU38_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU38 coil=MU38_C current=-8.139836691346028 color=0.667,0.247,0.71,0.3
+place MU38 z=58750
+coil MU39_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU39 coil=MU39_C current=-10.404394551133894 color=0.667,0.247,0.71,0.3
+place MU39 z=58950
+coil MU40_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MU40 coil=MU40_C current=-17.362191117710548 color=0.667,0.247,0.71,0.3
+place MU40 z=59150
+
+# main solenoid + correctors
+coil H10corrU1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H10corrU1 coil=H10corrU1_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H10corrU1 z=59256
+coil H10corrU2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H10corrU2 coil=H10corrU2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H10corrU2 z=59268
+coil H10corrU3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H10corrU3 coil=H10corrU3_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H10corrU3 z=59280
+coil H10_C innerRadius=30 outerRadius=90 length=528 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H10 coil=H10_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H10 z=59550
+coil H10corrD3_C innerRadius=30 outerRadius=115 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H10corrD3 coil=H10corrD3_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H10corrD3 z=59820
+coil H10corrD2_C innerRadius=30 outerRadius=125 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H10corrD2 coil=H10corrD2_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H10corrD2 z=59832
+coil H10corrD1_C innerRadius=30 outerRadius=135 length=12 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid H10corrD1 coil=H10corrD1_C current=-535.3 color=0.839,0.125,0.173,0.3
+place H10corrD1 z=59844
+
+# matching, downstream
+coil MD72_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD72 coil=MD72_C current=-8.795583024880816 color=0.667,0.247,0.71,0.3
+place MD72 z=60050
+coil MD73_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD73 coil=MD73_C current=-6.766712717143756 color=0.667,0.247,0.71,0.3
+place MD73 z=60250
+coil MD74_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD74 coil=MD74_C current=-1.8985279827274217 color=0.667,0.247,0.71,0.3
+place MD74 z=60450
+coil MD75_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD75 coil=MD75_C current=-8.987997260401727 color=0.667,0.247,0.71,0.3
+place MD75 z=60650
+coil MD76_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD76 coil=MD76_C current=-1.0920806249260746 color=0.667,0.247,0.71,0.3
+place MD76 z=60850
+coil MD77_C innerRadius=100 outerRadius=300 length=100 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid MD77 coil=MD77_C current=-10.249354781915962 color=0.667,0.247,0.71,0.3
+place MD77 z=61050
+
+# LH2 absorber + Si3N4 windows
+material LH_Abs9 Z=1 A=1.0079 density=0.0031786362579788014
+param abs_len=280.0
+param abs_pos=59550.0
+tubs A9 length=$abs_len material=LH_Abs9 innerRadius=0.0 outerRadius=25 color=0.28,0.61,0.77,0.35
+place A9 z=$abs_pos
+place Window_Si3N4 z=$abs_pos-$abs_len*0.5-$Si3N4_thickness*0.5
+place Window_Si3N4 z=$abs_pos+$abs_len*0.5+$Si3N4_thickness*0.5
+
+#============================================================
+# End lens
+#============================================================
+coil L11_C innerRadius=100 outerRadius=300 length=500 nSheets=10.0 tolerance=1 maxZ=7000
+solenoid L11 coil=L11_C current=-20.0 color=0.929,0.616,0.035,0.3
+place L11 z=61500
+
+#============================================================
+# Physics, beam, reference
+#============================================================
+physics QGSP_BERT
+beam ASCII file=BeamInput_Cell0.txt
+
+param ref_p0=145.89 #MeV/c
+reference particle=mu+ beamZ=0.0 referenceMomentum=$ref_p0 beamX=0.0 beamY=0.0 beamXp=0.0  beamYp=0.0 noEfield=0 noEloss=0
+#particlecolor mu+=0,0,1 mu-=1,0,0 e+=0.604,0.09,0.878 e-=0.969,0.737,0.035
+trackcuts keep=mu+,mu-
+
+
+#============================================================
+# Output
+#============================================================
+zntuple output file=FC_Lattice.txt format=FOR009.DAT zloop=0:61500.0:50
+
+#============================================================
+#  Optional: Visualizing fieldlines in the GUI
+#============================================================
+param do_field_map=1
+#if $do_field_map
+#  fieldntuple field_out format=ascii filename='LH_FCLattice_Fieldmap' z=0,61500.0,10
+#endif
